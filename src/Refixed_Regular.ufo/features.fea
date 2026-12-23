@@ -1,0 +1,11 @@
+feature aalt {
+  # lookups and rules
+} aalt;
+
+feature salt {
+  sub l by l.ss01;
+  sub p by p.ss01;
+  sub q by q.ss01;
+  sub i by i.ss01;
+  sub g by g.ss01;
+} salt;

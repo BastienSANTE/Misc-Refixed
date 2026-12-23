@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slash" format="2">
+  <advance width="480"/>
+  <unicode hex="002F"/>
+  <guideline x="0" y="80" angle="0" identifier="fontra-guideline-0"/>
+  <guideline x="0" y="160" angle="0"/>
+  <guideline x="0" y="240" angle="0"/>
+  <outline>
+    <contour>
+      <point x="320" y="720" type="line"/>
+      <point x="400" y="720" type="line"/>
+      <point x="400" y="680" type="line"/>
+      <point x="400" y="629" type="line"/>
+      <point x="80" y="69" type="line"/>
+      <point x="80" y="40" type="line"/>
+      <point x="80" y="0" type="line"/>
+      <point x="0" y="0" type="line"/>
+      <point x="0" y="40" type="line"/>
+      <point x="0" y="90" type="line"/>
+      <point x="320" y="650" type="line"/>
+      <point x="320" y="680" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.typemytype.robofont.guideline.locked.fontra-guideline-0</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>
